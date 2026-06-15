@@ -1,0 +1,57 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# Cache
+.cache/
+.cache/*
+*.cache
+
+# Logs
+logs/
+*.log
+
+# Qdrant local storage
+qdrant_storage/
+storage/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large data files
+data/
+*.pdf
+*.docx
+*.csv
+*.parquet
+*.zip
+
+# Model files
+*.pkl
+*.joblib
+*.pt
+*.bin
+*.safetensors
